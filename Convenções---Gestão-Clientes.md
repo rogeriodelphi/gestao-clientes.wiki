@@ -2,22 +2,24 @@
 
 Primeira maiúscula e no singular.
 
-Ex: Person, Employee, Seller, Proposal, Entry.
+Ex: Pessoa.
+***
+
 
 **Classes**
 
 Em nomes compostos maiúscula e juntas.
 
-Ex: PersonCreate, PersonList, PersonDetail (PEP 8).
+Ex: Person (PEP 8).
 
 **Funções**
 
-Nomes compostos minúsculos e separados com underline.
+Nomes compostos minúsculos e separados com __underline__.
 
-Ex: is_entry, get_context_data (PEP 8).
+Ex: _is_entry, get_context_data (PEP 8)._
 
 **Templates**
 
 Usar a mesma convenção.
 
-Ex: person_list.html, person_detail.html, person_form.html.
+Ex: _person_list.html, person_detail.html, person_form.html._
