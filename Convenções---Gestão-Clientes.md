@@ -2,7 +2,7 @@
 
 Primeira maiúscula e no singular.
 
-Ex: Pessoa.
+Ex: _Pessoa._
 ***
 
 **Classes**
