@@ -5,7 +5,6 @@ Primeira maiúscula e no singular.
 Ex: Pessoa.
 ***
 
-
 **Classes**
 
 Em nomes compostos maiúscula e juntas.
