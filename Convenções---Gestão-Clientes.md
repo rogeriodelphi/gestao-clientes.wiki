@@ -23,4 +23,4 @@ Ex: _is_entry, get_context_data (PEP 8)._
 
 Usar a mesma convenção.
 
-Ex: _person_list.html, person_detail.html, person_form.html._
+Ex: _person_list.html, person_form.html._
